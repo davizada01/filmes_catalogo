@@ -2813,5 +2813,20 @@
   "formato": "DVD",
   "idioma": "Português",
   "classificacao": "Livre (BR)"
+ },
+ {
+  "id": "1795699596226438400",
+  "titulo": "Guardiões da Galáxia",
+  "ano": 2014,
+  "duracao": 121,
+  "genero": [
+   "Ação",
+   "Ficção Científica"
+  ],
+  "diretor": "James Gunn",
+  "edicao": "Padrão",
+  "formato": "DVD",
+  "idioma": "Português",
+  "classificacao": "12 (BR)"
  }
 ]
